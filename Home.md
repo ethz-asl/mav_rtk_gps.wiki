@@ -14,5 +14,5 @@ This wiki will show you how to set up hardware and software to use an RTK GPS re
  * Testing Outdoor
 
 **Other/External Documentation**:
- * Piksi for UAV Aerial Surveying
+ * [Piksi for UAV Aerial Surveying](https://github.com/ethz-asl/mav_rtk_gps/blob/master/piksi_rtk_gps/docs/piksi_uav_whitepaper_final.pdf)
 
