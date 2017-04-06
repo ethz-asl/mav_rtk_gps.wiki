@@ -1,9 +1,10 @@
+There are two different sections, 
 # MAV
-## Components
+## Hardware
 * Piksi receiver v2.3.1 (**Swift Navigation will continue to offer customer support for Piksi v2.3.1 untill May 1, 2017**)
 * GPS Antenna "ANT-GPS-SH-MX", received with Piksi evaluation kit
-* Xbee Pro S2C (allows broadcasting -> we can have one base station and multiple MAVs with RTK)
-* SparkFun XBee Explorer Regulated (Used to connect Xbee Pro to on-board PC)
+* Xbee Pro S2C, with RP-SMA connector (allows broadcasting -> we can have one base station and multiple MAVs with RTK)
+* SparkFun XBee Explorer Regulated (Used to connect Xbee Pro to Piksi)
 
 ## System Configuration
 * **GPS antenna & Ground Plane**: place them as high as possible and far away from any other electronic device
@@ -27,6 +28,11 @@ GPS antenna is quite sensible to interference, especially to the one "close" to 
 **Possible Solutions**: 
  * Place the GPS antenna as far as possible from any other device, such as on-board computer, cameras, Piksi receiver, etc. This is probably the best thing you can do. Increasing the distance of the antenna from everything else really helps you a lot! See even [Antenna Placement Guidelines](http://docs.swiftnav.com/wiki/Piksi_User_Getting_Started_Guide#Antenna_Placement_Guidelines).
  * Avoid using USB 3.0 if possible. See [USB 3.0 Radio Frequency Interference](http://www.intel.com/content/www/us/en/io/universal-serial-bus/usb3-frequency-interference-paper.html). When it is not possible, the Placement of the GPS antenna should also be carefully considered on the platform and be located as far away as possible from a USB 3.0 connector and/or device. 
+* Copper tape can help to block noise. You can place it below the cover of your MAV.
+
+<p align="center">
+  <img src="https://cloud.githubusercontent.com/assets/5328930/24748214/4cdca622-1abf-11e7-9085-c2be2a5ebda2.png"/>
+</p>
 
 ### Piksi Disconnected
 **Behavior**: ROS driver outputs "Piksi disconnected".
@@ -34,3 +40,13 @@ GPS antenna is quite sensible to interference, especially to the one "close" to 
 **Possible Solutions**: See "Connections" section in this page.
 
 # Base Station
+## Hardware
+* Piksi receiver v2.3.1 (**Swift Navigation will continue to offer customer support for Piksi v2.3.1 untill May 1, 2017**)
+* GPS Antenna "TW3100 Permanent Mount GPS L1 Antenna"
+* Xbee Pro S2C, with RP-SMA connector (allows broadcasting -> we can have one base station and multiple MAVs with RTK)
+* SparkFun XBee Explorer Regulated (Used to connect Xbee Pro to Piksi)
+* Upboard 
+
+<p align="center">
+  <img src="https://cloud.githubusercontent.com/assets/5328930/24749637/1bc22df0-1ac4-11e7-8aa6-1b1671d6cea3.png"/>
+</p>
