@@ -1,4 +1,6 @@
-There are two different sections, 
+Chosse the appropriate section, based on which system you are setting up:
+* [Micro Aerial Vehicle](https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware#mav)
+* [Base Station](https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware#base-station)
 # MAV
 ## Hardware
 * Piksi receiver v2.3.1 (**Swift Navigation will continue to offer customer support for Piksi v2.3.1 untill May 1, 2017**)
@@ -47,6 +49,21 @@ GPS antenna is quite sensible to interference, especially to the one "close" to 
 * SparkFun XBee Explorer Regulated (Used to connect Xbee Pro to Piksi)
 * Upboard 
 
+## System Configuration
+* **GPS antenna**: place them as high as possible and far away from any other electronic device
+* **Piksi receiver**: put it inside the blue box
+* **Xbee**: put it on top of the blue box
+* **Upboard**: put it as far as possible from the GPS antenna (if you're using a buck converter to power the Upboard, place it as far as possible from the blue box)
+
 <p align="center">
   <img src="https://cloud.githubusercontent.com/assets/5328930/24749637/1bc22df0-1ac4-11e7-8aa6-1b1671d6cea3.png"/>
 </p>
+
+## Connections
+ * The base station is not subject to fast movements and shakes as an MAV. Therefore you can use a USB cable to connect Piksi to the Upboard
+
+## Known Issues
+### Low Number Of Satellites
+**Possible Solutions**:
+* Make sure the GPS antenna and Piksi are far away from possible noisy sources (i.e. Upbaord, buck converter, etc)
+* Check how many satellites should be visible in your zone: [calsky](http://www.calsky.com/cs.cgi?&lang=en)
