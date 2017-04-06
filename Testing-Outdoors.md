@@ -30,6 +30,8 @@ Tip: you can use the application "screen" and its [detach mode](https://www.rack
 
 # MAV
 Once you started piksi_base_station.launch you can power Piksi on your MAV.
+
+## Waiting for and RTK Fix
 An example of launch procedure is given by:
 ```
 roslaunch piksi_rtk_gps piksi_mav.launch
@@ -37,3 +39,7 @@ roslaunch piksi_rtk_gps piksi_mav.launch
 
 You can use our MAV-Piksi-GUI to check the status of your fix:
 **TODO (marco-tranzatto)**
+
+## Use Rovio and GPS
+**TODO (marco-tranzatto)
+** add rovio branch! **
