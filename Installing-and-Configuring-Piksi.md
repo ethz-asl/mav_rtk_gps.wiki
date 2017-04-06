@@ -1,0 +1,28 @@
+# ROS Driver
+Follow instruction in [piksi_rtk_gps](https://github.com/ethz-asl/mav_rtk_gps/blob/master/piksi_rtk_gps/README.md)
+
+# Piksi Console
+Check [installing piksi conole](http://docs.swiftnav.com/wiki/Piksi_User_Getting_Started_Guide#Installing_the_Piksi_Console). Binaries for Linux are available, use them ;)
+
+# Piksi Settings
+Plug Piksi in your PC and use Piksi Console to set (only once) the following settings.
+Each parameter name is followed by the name of its section in parenthesis. These settings can be changed in the "Settings" tab of Piksi Console.
+The below settings are the only one different from the default ones, used with:
+* STM Firmware Version v0.21
+* NAP Firmware Version v0.16
+* Piksi Console Version 0.30.9
+
+## Base Station
+The following configuration assumes you are using the USB port to plug Piksi to your PC (or Upboard, or whatever you wish to use) and an Xbee can be attached either to UART A or B of Piksi. 
+
+| param name (section name)                     | value       | meaning                                  |
+|-----------------------------------------------|-------------|------------------------------------------|
+|output every n obs (solution)                  | 1           |use max rate to send corrections          |
+|sbp message mask (uart uarta)                  | 64          |send only corrections over uart A         |
+|configure telemetry radio on boot (uart uarta) | False       |do not configure radio on uart A          |
+|baudrate (uart uarta)                          | 57600       |baudrate Xbee                             |
+|sbp message mask (uart uartb)                  | 64          |send only corrections over uart B         |
+|configure telemetry radio on boot (uart uartb) | False       |do not configure radio on uart B          |
+|baudrate (uart uartb)                          | 57600       |baudrate Xbee                             |
+
+
