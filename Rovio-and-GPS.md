@@ -27,7 +27,7 @@ The following parameters should be modified in the "PoseUpdate" section of your 
 ## Rovio NPOSE = 1
 In this mode the transformation between the Rovio inertial frame (W) and the reference inertial frame (I) is co-estimated. This means no "init_rovio_npose0" node is required.
 
-Follow the same procedure shown in [NPOSE=0](https://github.com/ethz-asl/mav_rtk_gps/wiki/Rovio-and-GPS), change all the required parameters and **then** update the following:
+Follow the same procedure shown in [NPOSE=0](https://github.com/ethz-asl/mav_rtk_gps/wiki/Rovio-and-GPS#rovio-npose--0), change all the required parameters and **then** update the following:
 
 | parameter name                   |  value      |    explanation                                   |
 |----------------------------------|-------------|--------------------------------------------------|
