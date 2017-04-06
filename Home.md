@@ -11,6 +11,7 @@ This wiki will show you how to set up hardware and software to use an RTK GPS re
 **Getting Started with Physical System**:
  * [Hardware](https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware)
  * [Installing and Configuring Piksi](https://github.com/ethz-asl/mav_rtk_gps/wiki/Installing-and-Configuring-Piksi)
+ * [Rovio and GPS](https://github.com/ethz-asl/mav_rtk_gps/wiki/Rovio-and-GPS)
  * [Testing Outdoors](https://github.com/ethz-asl/mav_rtk_gps/wiki/Testing-Outdoors)
 
 **Other/External Documentation**:
