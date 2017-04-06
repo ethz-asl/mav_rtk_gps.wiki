@@ -5,7 +5,7 @@ Follow instruction in [piksi_rtk_gps](https://github.com/ethz-asl/mav_rtk_gps/bl
 Check [installing piksi conole](http://docs.swiftnav.com/wiki/Piksi_User_Getting_Started_Guide#Installing_the_Piksi_Console). Binaries for Linux are available, use them ;)
 
 # Piksi Settings
-Plug Piksi in your PC and use Piksi Console to set (only once) the following settings.
+Plug Piksi in your PC and use Piksi Console to set (**only once**) the following settings.
 Each parameter name is followed by the name of its section in parenthesis. These settings can be changed in the "Settings" tab of Piksi Console.
 The below settings are the only one different from the default ones, used with:
 * STM Firmware Version v0.21
