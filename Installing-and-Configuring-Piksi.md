@@ -15,27 +15,27 @@ The below settings are the only one different from the default ones, used with:
 ## MAV
 The following configuration assumes you are using **UART B** to plug Piksi to the on-board PC and an Xbee is attached to **UART A** of Piksi. 
 
-| param name (section name)                     | value       | meaning                                  |
-|-----------------------------------------------|-------------|------------------------------------------|
-|sbp message mask (uart uarta)                  | 0           |do not send anything over Xbee            |
-|configure telemetry radio on boot (uart uarta) | False       |do not configure radio on uart A          |
-|baudrate (uart uarta)                          | 57600       |baudrate Xbee                             |
-|sbp message mask (uart uartb)                  | 65535       |send every message to the on-board PC     |
-|configure telemetry radio on boot (uart uartb) | False       |do not configure radio on uart B          |
-|baudrate (uart uartb)                          | 460800      |baudrate connection with on-board PC      |
+| Parameter (Section Name)                       | Value       | Description                              |
+|----------------------------------------------- |-------------|------------------------------------------|
+|`sbp message mask (uart uarta)`                 | 0           |do not send anything over Xbee.           |
+|`configure telemetry radio on boot (uart uarta)`| False       |do not configure radio on uart A.         |
+|`baudrate (uart uarta)`                         | 57600       |baudrate Xbee.                            |
+|`sbp message mask (uart uartb)`                 | 65535       |send every message to the on-board PC.    |
+|`configure telemetry radio on boot (uart uartb)`| False       |do not configure radio on uart B.         |
+|`baudrate (uart uartb)`                         | 460800      |baudrate connection with on-board PC.     |
 
 ## Base Station
 The following configuration assumes you are using the **USB port** to plug Piksi to your PC (or Upboard, or whatever you wish to use) and an Xbee is attached to the UART port (either A or B) of Piksi. 
 
-| param name (section name)                     | value       | meaning                                  |
-|-----------------------------------------------|-------------|------------------------------------------|
-|obs msg max size (sbp)                         | 254         |do not split serial messages              |
-|output every n obs (solution)                  | 1           |use max rate to send corrections          |
-|sbp message mask (uart uarta)                  | 64          |send only corrections over uart A         |
-|configure telemetry radio on boot (uart uarta) | False       |do not configure radio on uart A          |
-|baudrate (uart uarta)                          | 57600       |baudrate Xbee                             |
-|sbp message mask (uart uartb)                  | 64          |send only corrections over uart B         |
-|configure telemetry radio on boot (uart uartb) | False       |do not configure radio on uart B          |
-|baudrate (uart uartb)                          | 57600       |baudrate Xbee                             |
+| Parameter (Section Name)                       | Value       | Description                              |
+|----------------------------------------------- |-------------|------------------------------------------|
+|`obs msg max size (sbp)`                        | 254         |do not split serial messages.             |
+|`output every n obs (solution)`                 | 1           |use max rate to send corrections.         |
+|`sbp message mask (uart uarta)`                 | 64          |send only corrections over uart A.        |
+|`configure telemetry radio on boot (uart uarta)`| False       |do not configure radio on uart A.         |
+|`baudrate (uart uarta)`                         | 57600       |baudrate Xbee.                            |
+|`sbp message mask (uart uartb)`                 | 64          |send only corrections over uart B.        |
+|`configure telemetry radio on boot (uart uartb)`| False       |do not configure radio on uart B.         |
+|`baudrate (uart uartb)`                         | 57600       |baudrate Xbee.                            |
 
 
