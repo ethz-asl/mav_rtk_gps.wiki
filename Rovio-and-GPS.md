@@ -22,7 +22,7 @@ The following parameters should be modified in the "PoseUpdate" section of your 
 |noFeedbackToRovio                 | false       |  Rovio should benefit from the external pose     |
 |doInertialAlignmentAtStart        | false       |  alignment triggered by init_rovio_npose0 node   |
 |qVM_x, qVM_y, qVM_z, qVM_q        | output Matlab script  |  -                                     |
-|MrMV_x, MrMV_y, MrMV_z, MrMV_w    | output Matlab script  |  -                                     |
+|MrMV_x, MrMV_y, MrMV_z            | output Matlab script  |  -                                     |
 
 ## Rovio NPOSE = 1
 In this mode the transformation between the Rovio inertial frame (W) and the reference inertial frame (I) is co-estimated. This means no "init_rovio_npose0" node is required.
