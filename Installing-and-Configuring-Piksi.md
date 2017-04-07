@@ -1,5 +1,5 @@
 # ROS Driver
-Follow instruction in [piksi_rtk_gps](https://github.com/ethz-asl/mav_rtk_gps/blob/master/piksi_rtk_gps/README.md)
+Follow instruction in [piksi_rtk_gps](https://github.com/ethz-asl/mav_rtk_gps/blob/master/piksi_rtk_gps/README.md#installation-and-configuration)
 
 # Piksi Console
 Check [installing piksi conole](http://docs.swiftnav.com/wiki/Piksi_User_Getting_Started_Guide#Installing_the_Piksi_Console). Binaries for Linux are available, use them ;)
@@ -13,7 +13,7 @@ The below settings are the only one different from the default ones, used with:
 * Piksi Console Version 0.30.9
 
 ## MAV
-The following configuration assumes you are using **UART B** to plug Piksi to the on-board PC and an Xbee is attached to **UART A** of Piksi. 
+The following configuration assumes you are using **UART B** to plug Piksi to the on-board PC and an Xbee is attached to **UART A** of Piksi. Remember to adjust baudrate settings in ROS driver!
 
 | Parameter (Section Name)                       | Value       | Description                              |
 |----------------------------------------------- |-------------|------------------------------------------|
@@ -25,7 +25,7 @@ The following configuration assumes you are using **UART B** to plug Piksi to th
 |`baudrate (uart uartb)`                         | 460800      |baudrate connection with on-board PC.     |
 
 ## Base Station
-The following configuration assumes you are using the **USB port** to plug Piksi to your PC (or Upboard, or whatever you wish to use) and an Xbee is attached to the UART port (either A or B) of Piksi. 
+The following configuration assumes you are using the **USB port** to plug Piksi to your PC (or Upboard, or whatever you wish to use) and an Xbee is attached to the UART port (either A or B) of Piksi. Remember to adjust baudrate settings in ROS driver!
 
 | Parameter (Section Name)                       | Value       | Description                              |
 |----------------------------------------------- |-------------|------------------------------------------|
