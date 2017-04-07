@@ -1,6 +1,7 @@
 Chosse the appropriate section, based on which system you are setting up:
 * [Micro Aerial Vehicle](https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware#mav)
 * [Base Station](https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware#base-station)
+* [Xbee Configuration](https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware#xbee-configuration)
 # MAV
 ## Hardware
 * Piksi receiver v2.3.1 (**Swift Navigation will continue to offer customer support for Piksi v2.3.1 untill May 1, 2017**)
@@ -11,7 +12,7 @@ Chosse the appropriate section, based on which system you are setting up:
 ## System Configuration
 * **GPS antenna & Ground Plane**: place them as high as possible and far away from any other electronic device
 * **Piksi receiver**: put it anywhere you like but try to place it as far as possible from the GPS antenna
-* **Xbee**: put it anywhere you like but try to place it as far as possible from the GPS antenna
+* **Xbee**: put it anywhere you like but try to place it as far as possible from the GPS antenna. See [Xbee Configuration](https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware#xbee-configuration) to configure it
 
 ![HardwareSetup](https://cloud.githubusercontent.com/assets/5328930/24745681/c939fc5a-1ab6-11e7-803c-3ca9757c8375.png)
 
@@ -52,7 +53,7 @@ GPS antenna is quite sensible to interference, especially to the one "close" to 
 ## System Configuration
 * **GPS antenna**: place them as high as possible and far away from any other electronic device
 * **Piksi receiver**: put it inside the blue box
-* **Xbee**: put it on top of the blue box
+* **Xbee**: put it on top of the blue box. See [Xbee Configuration](https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware#xbee-configuration) to configure it
 * **Upboard**: put it as far as possible from the GPS antenna (if you're using a buck converter to power the Upboard, place it as far as possible from the blue box)
 
 <p align="center">
@@ -67,3 +68,10 @@ GPS antenna is quite sensible to interference, especially to the one "close" to 
 **Possible Solutions**:
 * Make sure the GPS antenna and Piksi are far away from possible noisy sources (i.e. Upbaord, buck converter, etc)
 * Check how many satellites should be visible in your zone: [calsky](http://www.calsky.com/cs.cgi?&lang=en)
+
+# Xbee Configuration
+Get familiar with Xbee configuration by reading the (short) wiki page in [mav_tools](https://github.com/ethz-asl/mav_tools/wiki/xBee-Configuration).
+You can use an evaluation XBee board to program your devices. It looks like [this](https://github.com/ethz-asl/mav_rtk_gps/files/904847/xbibudev_referenceguide.pdf) and should be in one drawer near the flying room.
+
+Ready for use configurations, tested successfully in MBZIRC 2017, are available in **TODO** utils folder.
+Use [XCTU](https://www.digi.com/products/xbee-rf-solutions/xctu-software/xctu) to connect to your Xbee and load these configurations.
