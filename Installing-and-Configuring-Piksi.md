@@ -38,4 +38,18 @@ The following configuration assumes you are using the **USB port** to plug Piksi
 |`configure telemetry radio on boot (uart uartb)`| False       |do not configure radio on uart B.         |
 |`baudrate (uart uartb)`                         | 57600       |baudrate Xbee.                            |
 
+# Piksi LEDs Code
+**Green LED Light**
+* Solid: Piksi is in simulation mode.
+* Flashing slowly: Piksi has booted up, but has not tracked enough satellites (4) with signal strengths over 33dB-Hz, in order to generate a position solution. 
+* Flashing fast a number of times, then pause and repeat: Piksi is generating Single Point Position solutions. The green LED light will flash the number of satellites Piksi has successfully tracked, then pause and repeat.
+
+**Red LED Light**
+* Flashing quickly: Piksi is starting up. You normally observe this when you connect Piksi to a power source, such as a computer.
+* Flashing intermittently: Piksi will flash when it correctly receives an observation packet from another Piksi.
+* Flashing slowly: Piksi has received an unrecoverable error and a watchdog reset is imminent.
+
+**Both Lights**
+* Both lights flashing quickly and in synch: Piksi is bootloading.
+* Both lights are on and solid briefly: Piksi is erasing flash memory on device during bootloading.
 
