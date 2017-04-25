@@ -6,7 +6,7 @@ Rovio supports different calibration modes for handling additional external pose
 Today (06 April 2017) two different modes have been tested: NPOSE = 0 and NPOSE = 1, with different results and initial requirements. Choose the appropriate following section based on which mode you wish to use.
 
 ## Rovio NPOSE = 0
-In this mode no additional calibration is performed. That is, to fuse GPS external pose measurements it is mandatory to align (same orientation) GPS frame and Rovio odometry frame. This is done by [init_rovio_npose0](https://github.com/ethz-asl/mav_rtk_gps/tree/master/init_rovio_npose0) and explained in [Testing Outdoors](https://github.com/ethz-asl/mav_rtk_gps/wiki/Testing-Outdoors/_edit) wiki page.
+In this mode no additional calibration is performed. That is, to fuse GPS external pose measurements it is mandatory to align (same orientation) GPS frame and Rovio odometry frame. This is done by [init_rovio_npose0](https://github.com/ethz-asl/mav_rtk_gps/tree/master/init_rovio_npose0) and explained in [Testing Outdoors](https://github.com/ethz-asl/mav_rtk_gps/wiki/Testing-Outdoors) wiki page.
 
 Before proceeding any further you need to run the following script in Matlab: [configure_external_antenna_position.m](https://github.com/ethz-asl/mav_rtk_gps/blob/master/utils/configure_external_antenna_position.m) and you **need to change** [user's parameters](https://github.com/ethz-asl/mav_rtk_gps/blob/master/utils/configure_external_antenna_position.m#L22) based on your system.
 The following parameters should be modified in the "PoseUpdate" section of your rovio.info file to allow fusing external GPS pose measurements:
