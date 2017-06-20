@@ -2,9 +2,11 @@ Welcome to the mav_rtk_gps wiki!
 
 This wiki will show you how to set up hardware and software to use an RTK GPS receiver on your MAV.
 
+**Beware that there are two hardware versions**: [V2](http://docs.swiftnav.com/pdfs/piksi_datasheet_v2.3.1.pdf) and [Multi](https://www.swiftnav.com/piksi-multi). Piksi v2.3.1 was discontinued April 1st, 2017.
+
 **Getting Started**:
-* [Piksi Getting Started](http://docs.swiftnav.com/wiki/Piksi_User_Getting_Started_Guide)
-* [Piksi RTK Receiver Wiki](http://docs.swiftnav.com/wiki/Main_Page)
+* [Piksi V2 Wiki](http://docs.swiftnav.com/wiki/Main_Page)
+* [Piksi Multi Wiki](https://support.swiftnav.com/customer/en/portal/topics/961591-piksi-multi/articles)
 * [Understanding GPS RTK Technology](http://support.swiftnav.com/customer/en/portal/articles/2492803-understanding-gps-rtk-technology)
 
 
