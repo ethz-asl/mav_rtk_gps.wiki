@@ -3,9 +3,15 @@ Chosse the appropriate section, based on which system you are setting up:
 * [Base Station](https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware#base-station)
 * [Xbee Configuration](https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware#xbee-configuration)
 # MAV
-## Hardware
-* Piksi receiver v2.3.1 (**Swift Navigation will continue to offer customer support for Piksi v2.3.1 untill May 1, 2017**)
+## Hardware (with Piksi V2)
+* Piksi receiver v2.3.1 (**Swift Navigation will continue to offer customer support for Piksi v2.3.1 untill May 1, 2017**).
 * GPS Antenna "ANT-GPS-SH-MX", received with Piksi evaluation kit
+* Xbee Pro S2C, with RP-SMA connector (allows broadcasting -> we can have one base station and multiple MAVs with RTK).
+* SparkFun XBee Explorer Regulated (Used to connect Xbee Pro to Piksi).
+
+## Hardware (with Piksi Multi)
+* Piksi receiver Multi.
+* GPS Antenna "Tallysman TW3870E ".
 * Xbee Pro S2C, with RP-SMA connector (allows broadcasting -> we can have one base station and multiple MAVs with RTK)
 * SparkFun XBee Explorer Regulated (Used to connect Xbee Pro to Piksi)
 
@@ -70,7 +76,7 @@ GPS antenna is quite sensible to interference, especially to the one "close" to 
 * Check how many satellites should be visible in your zone: [calsky](http://www.calsky.com/cs.cgi?&lang=en)
 
 # Xbee Configuration
-Get familiar with Xbee configuration by reading the (short) wiki page in [mav_tools](https://github.com/ethz-asl/mav_tools/wiki/xBee-Configuration).
+Get familiar with Xbee configuration by reading the (short) wiki page in [mav_tools](https://github.com/ethz-asl/mav_tools/wiki/xBee-Configuration) (at the moment available only for ETH-ASL staff).
 You can use an evaluation XBee board to program your devices . It looks like [this](https://github.com/ethz-asl/mav_rtk_gps/files/904847/xbibudev_referenceguide.pdf) (do not plug P8 with a jumper!) and should be in one drawer near the flying room.
 
 Ready for use configurations, tested successfully in MBZIRC 2017, are available in [xbee folder](https://github.com/ethz-asl/mav_rtk_gps/tree/master/utils/xbee).
