@@ -16,7 +16,7 @@ This wiki will show you how to set up hardware and software to use an RTK GPS re
  * [Rovio and GPS](https://github.com/ethz-asl/mav_rtk_gps/wiki/Rovio-and-GPS)
  * [Testing Outdoors](https://github.com/ethz-asl/mav_rtk_gps/wiki/Testing-Outdoors)
 
-** Good To Know
+**Good To Know**:
  * [Corrections Over WiFi](https://github.com/ethz-asl/mav_rtk_gps/wiki/Corrections-Over-WiFi)
 
 **Other/External Documentation**:
