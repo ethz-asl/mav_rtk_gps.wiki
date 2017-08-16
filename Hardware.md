@@ -2,6 +2,7 @@ Chosse the appropriate section, based on which system you are setting up:
 * [Micro Aerial Vehicle](https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware#mav)
 * [Base Station](https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware#base-station)
 * [Xbee Configuration](https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware#xbee-configuration)
+* [Piksi Multi FTDI Cable] (https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware#piksi-multi-ftdi-cable)
 # MAV
 ## Hardware (with Piksi V2)
 * Piksi receiver v2.3.1 (**Swift Navigation will continue to offer customer support for Piksi v2.3.1 untill May 1, 2017**).
@@ -81,3 +82,27 @@ You can use an evaluation XBee board to program your devices . It looks like [th
 
 Ready for use configurations, tested successfully in MBZIRC 2017, are available in [xbee folder](https://github.com/ethz-asl/mav_rtk_gps/tree/master/utils/xbee).
 Use [XCTU](https://www.digi.com/products/xbee-rf-solutions/xctu-software/xctu) to connect to your Xbee and load these configurations.
+
+# Piksi Multi FTDI Cable
+![](https://user-images.githubusercontent.com/5328930/29364649-81fdac56-8294-11e7-8753-931140b9cb3e.png)
+
+**Requirements**
+ - 20-pin ribbon cable (Connector: TLE-110-01-G-DV-A-TR);
+ - FTDI cable operating at 3.3V (example [TTL-232R-3V3-WE](https://www.digikey.ch/products/en?keywords=TTL-232R-3V3-WE) );
+ - [Xbee Explorer Board](https://www.sparkfun.com/products/11373)
+
+**Cabling Pinout**
+
+| Piksi Multi 20-pin Connector Pin | FTDI Cable        | Purpose                                             |
+| ---------------------------------| ------------------|-----------------------------------------------------|
+| 1 (Vin)                          | Red Wire          | Power Piksi using 5V provided by FTDI cable         |
+| 14 (UART1 TX)                    | Orange Wire (TXD) | Data output from Piksi Multi to PC (navigation)     |
+| 15 (UART1 RX)                    | Yellow Wire (RXD) | Data input from PC to Piksi Multi (corrections)     |
+| 16 (GND)                         | Black Wire        | Ground provided by FTDI cable                       |
+
+| Piksi Multi 20-pin Connector Pin | Explorer Board | Purpose                                             |
+| ---------------------------------| ---------------|-----------------------------------------------------|
+| 1 (Vin)                          | 5V             | Power Xbee board using 5V provided by FTDI cable    |
+| 11 (UART0 TX)                    | DIN            | Data output from Piksi Multi (base station) to Xbee (correction)    |
+| 12 (UART0 RX)                    | DOUT           | Data input from Xbee to Piksi Multi (rover) (correction)    |
+| 13 (GND)                         | GND            | Ground provided by Piksi Multi                      |
