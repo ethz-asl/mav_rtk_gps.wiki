@@ -2,7 +2,7 @@ Chosse the appropriate section, based on which system you are setting up:
 * [Micro Aerial Vehicle](https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware#mav)
 * [Base Station](https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware#base-station)
 * [Xbee Configuration](https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware#xbee-configuration)
-* [Piksi Multi FTDI Cable] (https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware#piksi-multi-ftdi-cable)
+* [Piksi Multi FTDI Cable](https://github.com/ethz-asl/mav_rtk_gps/wiki/Hardware#piksi-multi-ftdi-cable)
 # MAV
 ## Hardware (with Piksi V2)
 * Piksi receiver v2.3.1 (**Swift Navigation will continue to offer customer support for Piksi v2.3.1 untill May 1, 2017**).
