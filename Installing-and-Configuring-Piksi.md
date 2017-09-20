@@ -31,6 +31,7 @@ The following configuration assumes you are using the **UART 1** to plug Piksi M
 |----------------------------------------------- |-------------|------------------------------------------|
 |`obs msg max size (sbp)`                        | 254         |do not split serial messages.             |
 |`output every n obs (solution)`                 | 1           |use max rate to send corrections.         |
+|`surveyed position (broadcast)`                 | True        |send out surveyed position.               |
 |`enabled sbp messages (uart0)`                  | 72,74,65535 |send corrections over Xbee.               |
 |`baudrate (uart0)`                              | 57600       |baudrate Xbee.                            |
 |`enabled sbp messages (uart1)`                  |(empty field)|forward everything to on-board PC.        |
