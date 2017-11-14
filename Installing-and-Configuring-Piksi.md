@@ -1,7 +1,7 @@
 # ROS Driver
 **WARNING: install __ONLY ONE__ ROS driver, depending of which Hardware version you are using**:
- * [Piksi V2](https://github.com/ethz-asl/mav_rtk_gps/blob/master/piksi_rtk_gps/README.md#installation-and-configuration)
  * [Piksi Multi](https://github.com/ethz-asl/mav_rtk_gps/tree/master/piksi_multi_rtk_gps#installation-and-configuration)
+ * [~~Piksi V2~~](https://github.com/ethz-asl/mav_rtk_gps/blob/master/piksi_rtk_gps/README.md#installation-and-configuration) (NOT supported anymore).
 
 # Piksi Console
 Check [installing piksi conole](http://docs.swiftnav.com/wiki/Piksi_User_Getting_Started_Guide#Installing_the_Piksi_Console). Binaries for Linux are available, use them ;)
