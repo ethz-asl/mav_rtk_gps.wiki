@@ -31,8 +31,8 @@ screen -r # re-attach to previous session of screen
 ```
 Stop the node and close screen by typing "Ctrl-a", "k", "y".
 
-# MAV
-Once you started piksi_multi_base_station.launch you can power Piksi on your MAV.
+# Rover
+Once you started piksi_multi_base_station.launch you can power Piksi on your rover/robot.
 
 ## Waiting for and RTK Fix
 An example of launch procedure is given by:
@@ -40,7 +40,7 @@ An example of launch procedure is given by:
 roslaunch piksi_multi_rtk_gps piksi_multi_mav.launch
 ```
 
-You can use MAV-Piksi-GUI (on your PC, not onboard the MAV!) to check the status of your fix (remember to set `ROS_MASTER_URI` and `ROS_IP` on your PC, or to use node manager).
+You can use MAV-Piksi-GUI (on your PC, not onboard the rover!) to check the status of your fix (remember to set `ROS_MASTER_URI` and `ROS_IP` on your PC, or to use node manager).
 
 ```
 roslaunch mav_rtk_gui rtk_multi_info_example.launch
