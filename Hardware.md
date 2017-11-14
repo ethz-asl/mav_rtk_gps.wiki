@@ -92,7 +92,7 @@ GPS antenna is quite sensible to interference, especially to the one "close" to 
 * Check how many satellites should be visible in your zone: [calsky](http://www.calsky.com/cs.cgi?&lang=en)
 
 # Xbee Configuration
-Get familiar with Xbee configuration by reading the (short) wiki page in [mav_tools](https://github.com/ethz-asl/mav_tools/wiki/xBee-Configuration) (at the moment available only for ETH-ASL staff).
+Get familiar with Xbee configuration by reading the (short) wiki page in [Xbee page](https://github.com/ethz-asl/mav_rtk_gps/wiki/Xbee).
 You can use an evaluation XBee board to program your devices . It looks like [this](https://github.com/ethz-asl/mav_rtk_gps/files/904847/xbibudev_referenceguide.pdf) (do not plug P8 with a jumper!) and should be in one drawer near the flying room.
 
 Ready for use configurations, tested successfully in MBZIRC 2017 and ERL 2017, are available in [xbee folder](https://github.com/ethz-asl/mav_rtk_gps/tree/master/utils/xbee).
