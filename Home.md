@@ -21,6 +21,4 @@ We support only Piksi Multi drivers and will **NOT** update ROS driver for V2.3 
  * [Corrections Over WiFi](https://github.com/ethz-asl/mav_rtk_gps/wiki/Corrections-Over-WiFi)
  * [Xbee](https://github.com/ethz-asl/mav_rtk_gps/wiki/Xbee)
 
-**Other/External Documentation**:
- * [Piksi for UAV Aerial Surveying](https://github.com/ethz-asl/mav_rtk_gps/blob/master/piksi_rtk_gps/docs/piksi_uav_whitepaper_final.pdf)
 
